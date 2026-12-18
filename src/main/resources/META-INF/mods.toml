@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+# Si el cliente no tiene el mismo mod/version, no puede entrar al server
+displayTest="MATCH_VERSION"
+
+[[mods]]
+modId="meliutils"
+version="1.4.0"
+displayName="MeliUtils"
+description='''Utilidades del server. Incluye /ragelock: bloquea Escape, Alt+F4 y el cierre de ventana.'''
+
+[[dependencies.meliutils]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.10,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.meliutils]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.meliutils]]
+modId="melicore"
+mandatory=true
+versionRange="[1.0.0,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.meliutils]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.4,)"
+ordering="NONE"
+side="BOTH"
